@@ -22,11 +22,6 @@ opencode auth login zai-coding-plan
 
 ### [Setup MCP(s)](https://opencode.ai/docs/mcp-servers)
 
-- CD into correct directory
-```bash
-cd "$HOME/.config/opencode"
-```
-
 - Set z.ai API key environment variable
 ```
 Z_AI_API_KEY="YOUR_API_KEY"
@@ -34,20 +29,20 @@ Z_AI_API_KEY="YOUR_API_KEY"
 
 - Vision MCP server (local) - [*Reference*](https://docs.z.ai/devpack/mcp/vision-mcp-server#opencode)
 ```bash
-opencode mcp add zai-vision \
+opencode mcp add zai-vision --global \
   --env Z_AI_API_KEY="$Z_AI_API_KEY" \
   --env Z_AI_MODE=ZAI \
   -- npx -y @z_ai/mcp-server
 ```
 - Web Search MCP server (remote) - [*Reference*](https://docs.z.ai/devpack/mcp/search-mcp-server#opencode)
 ```bash
-opencode mcp add web-search-prime \
+opencode mcp add web-search-prime --global \
   --url https://api.z.ai/api/mcp/web_search_prime/mcp \
   --header "Authorization=Bearer $Z_AI_API_KEY"
 ```
 - Web Reader MCP server (remote) - [*Reference*](https://docs.z.ai/devpack/mcp/reader-mcp-server#opencode)
 ```bash
-opencode mcp add web-reader \
+opencode mcp add web-reader --global \
   --url https://api.z.ai/api/mcp/web_reader/mcp \
   --header "Authorization=Bearer $Z_AI_API_KEY"
 ```
