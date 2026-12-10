@@ -13,23 +13,24 @@ sudo pacman -S opencode
 
 ### [Setup Z.ai (GLM)](https://docs.z.ai/devpack/tool/opencode)
 
-- Set z.ai API key environment variable
-```
-Z_AI_API_KEY="YOUR_API_KEY"
-```
-
 - Authenticate
 ```bash
 opencode auth login zai-coding-plan
 ```
 
+---
+
+### [Setup MCP(s)](https://opencode.ai/docs/mcp-servers)
+
+- CD into correct directory
 ```bash
 cd "$HOME/.config/opencode"
 ```
 
----
-
-### [Setup MCP(s)](https://opencode.ai/docs/mcp-servers)
+- Set z.ai API key environment variable
+```
+Z_AI_API_KEY="YOUR_API_KEY"
+```
 
 - Vision MCP server (local) - [*Reference*](https://docs.z.ai/devpack/mcp/vision-mcp-server#opencode)
 ```bash
