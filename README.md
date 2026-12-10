@@ -20,7 +20,11 @@ Z_AI_API_KEY="YOUR_API_KEY"
 
 - Authenticate
 ```bash
-opencode auth login
+opencode auth login zai-coding-plan
+```
+
+```bash
+cd "$HOME/.config/opencode"
 ```
 
 ---
