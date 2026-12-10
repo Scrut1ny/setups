@@ -23,7 +23,7 @@ opencode auth login zai-coding-plan
 ### [Setup MCP(s)](https://opencode.ai/docs/mcp-servers)
 
 - Set z.ai API key environment variable
-```
+```bash
 export Z_AI_API_KEY="YOUR_API_KEY"
 ```
 
@@ -51,9 +51,19 @@ opencode mcp add web-reader --global \
 
 - IDA Assist (MCP) - [*Reference*](https://docs.hex-rays.com/add-ons/assist/getting-started#bring-your-terminal-agent-optional)
 ```bash
-opencode mcp add ida -- \
+opencode mcp add ida --global -- \
   "$HOME/.idapro/plugins/assist/bin/assist" \
   --mcp
+```
+
+---
+
+- Firefox DevTools MCP - [*Reference*](https://firefox-source-docs.mozilla.org/ai-agent-tools/firefox-devtools-mcp.html)
+```bash
+sudo pacman -S nodejs npm
+```
+```bash
+opencode mcp add firefox-devtools --global -- npx -y firefox-devtools-mcp
 ```
 
 ---
