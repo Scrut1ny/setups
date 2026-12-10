@@ -28,6 +28,10 @@ opencode auth login zai-coding-plan
 ```bash
 export Z_AI_API_KEY="YOUR_API_KEY"
 ```
+- Recover API key from OpenCode
+```
+sqlite3 -noheader "$HOME/.local/share/opencode/opencode.db" "SELECT json_extract(value, '$.key') FROM credential WHERE label = 'Z.AI Coding Plan';"
+```
 
 - Vision MCP server (local) - [*Reference*](https://docs.z.ai/devpack/mcp/vision-mcp-server#opencode)
 ```bash
