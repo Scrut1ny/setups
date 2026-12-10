@@ -9,6 +9,8 @@
 sudo pacman -S opencode
 ```
 
+- [MCP servers](https://opencode.ai/docs/mcp-servers)
+
 ### Setup Z.ai (GLM)
 
 ---
@@ -18,7 +20,7 @@ sudo pacman -S opencode
 Z_AI_API_KEY="YOUR_API_KEY"
 ```
 
-- Authenticate
+- Authenticate - [*Reference*](https://docs.z.ai/devpack/tool/opencode)
 ```bash
 opencode auth login zai-coding-plan
 ```
@@ -29,20 +31,20 @@ cd "$HOME/.config/opencode"
 
 ---
 
-- Vision MCP server (local)
+- Vision MCP server (local) - [*Reference*](https://docs.z.ai/devpack/mcp/vision-mcp-server#opencode)
 ```bash
 opencode mcp add zai-vision \
   --env Z_AI_API_KEY="$Z_AI_API_KEY" \
   --env Z_AI_MODE=ZAI \
   -- npx -y @z_ai/mcp-server
 ```
-- Web Search MCP server (remote)
+- Web Search MCP server (remote) - [*Reference*](https://docs.z.ai/devpack/mcp/search-mcp-server#opencode)
 ```bash
 opencode mcp add web-search-prime \
   --url https://api.z.ai/api/mcp/web_search_prime/mcp \
   --header "Authorization=Bearer $Z_AI_API_KEY"
 ```
-- Web Reader MCP server (remote)
+- Web Reader MCP server (remote) - [*Reference*](https://docs.z.ai/devpack/mcp/reader-mcp-server#opencode)
 ```bash
 opencode mcp add web-reader \
   --url https://api.z.ai/api/mcp/web_reader/mcp \
@@ -51,7 +53,7 @@ opencode mcp add web-reader \
 
 ---
 
-- IDA Assist (MCP)
+- IDA Assist (MCP) - [*Reference*](https://docs.hex-rays.com/add-ons/assist/getting-started#bring-your-terminal-agent-optional)
 ```bash
 opencode mcp add ida -- \
   "$HOME/.idapro/plugins/assist/bin/assist" \
@@ -60,7 +62,7 @@ opencode mcp add ida -- \
 
 ---
 
-- Ponytail (plugin)
+- Ponytail (plugin) - [*Reference*](https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md#opencode)
 ```bash
 opencode plugin add @dietrichgebert/ponytail
 ```
