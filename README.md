@@ -4,21 +4,21 @@
 <summary>Select to view...</summary>
 
 ### Installation
-- Arch Linux
+- Arch Linux ([package](https://archlinux.org/packages/extra/x86_64/opencode/))
 ```bash
 sudo pacman -S opencode
 ```
 
 ---
 
-### Setup Z.ai (GLM)
+### [Setup Z.ai (GLM)](https://docs.z.ai/devpack/tool/opencode)
 
 - Set z.ai API key environment variable
 ```
 Z_AI_API_KEY="YOUR_API_KEY"
 ```
 
-- Authenticate - [*Reference*](https://docs.z.ai/devpack/tool/opencode)
+- Authenticate
 ```bash
 opencode auth login zai-coding-plan
 ```
@@ -62,7 +62,7 @@ opencode mcp add ida -- \
 
 ---
 
-### Setup plugin(s)
+### [Setup plugin(s)](https://opencode.ai/docs/plugins/)
 
 - Ponytail (plugin) - [*Reference*](https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md#opencode)
 ```bash
