@@ -1,3 +1,5 @@
+- OpenCode + GLM + Sleev + Context7 + Ponytail
+
 ## OpenCode
 
 <details>
