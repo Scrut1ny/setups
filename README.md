@@ -24,7 +24,7 @@ opencode auth login zai-coding-plan
 
 - Set z.ai API key environment variable
 ```
-Z_AI_API_KEY="YOUR_API_KEY"
+export Z_AI_API_KEY="YOUR_API_KEY"
 ```
 
 - Vision MCP server (local) - [*Reference*](https://docs.z.ai/devpack/mcp/vision-mcp-server#opencode)
