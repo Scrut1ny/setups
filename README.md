@@ -9,11 +9,9 @@
 sudo pacman -S opencode
 ```
 
-- [MCP servers](https://opencode.ai/docs/mcp-servers)
+---
 
 ### Setup Z.ai (GLM)
-
----
 
 - Set z.ai API key environment variable
 ```
@@ -30,6 +28,8 @@ cd "$HOME/.config/opencode"
 ```
 
 ---
+
+### [Setup MCP(s)](https://opencode.ai/docs/mcp-servers)
 
 - Vision MCP server (local) - [*Reference*](https://docs.z.ai/devpack/mcp/vision-mcp-server#opencode)
 ```bash
@@ -61,6 +61,8 @@ opencode mcp add ida -- \
 ```
 
 ---
+
+### Setup plugin(s)
 
 - Ponytail (plugin) - [*Reference*](https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md#opencode)
 ```bash
